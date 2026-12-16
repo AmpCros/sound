@@ -1,0 +1,131 @@
+@import "tailwindcss";
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #0b0d11;
+    color: #e4e7ec;
+    color-scheme: dark;
+    font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    overflow: hidden;
+  }
+}
+
+/* Custom sleek dark scrollbars for console panels */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f1218;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2a3140;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3d475c;
+}
+
+.console-panel {
+  background: linear-gradient(180deg, #161a22 0%, #11141b 100%);
+  border: 1px solid #252b38;
+}
+
+.console-lcd {
+  background: linear-gradient(180deg, #0b1017 0%, #0e1520 100%);
+  box-shadow: inset 0 1px 4px rgba(0, 0, 0, 0.75);
+}
+
+.fader-cap {
+  background: linear-gradient(
+    180deg,
+    #d4d8e1 0%,
+    #9aa3b2 18%,
+    #5f6878 46%,
+    #3d4452 50%,
+    #687283 54%,
+    #a8b0be 84%,
+    #dce0e8 100%
+  );
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.75), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+}
+
+.fader-cap-amber {
+  background: linear-gradient(
+    180deg,
+    #fde68a 0%,
+    #f59e0b 20%,
+    #b45309 47%,
+    #78350f 50%,
+    #b45309 53%,
+    #f59e0b 82%,
+    #fde68a 100%
+  );
+  box-shadow: 0 3px 10px rgba(245, 158, 11, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+}
+
+.fader-cap-purple {
+  background: linear-gradient(
+    180deg,
+    #e9d5ff 0%,
+    #a855f7 20%,
+    #6b21a8 47%,
+    #4c1d95 50%,
+    #6b21a8 53%,
+    #a855f7 82%,
+    #e9d5ff 100%
+  );
+  box-shadow: 0 3px 10px rgba(168, 85, 247, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+}
+
+.fader-cap-cyan {
+  background: linear-gradient(
+    180deg,
+    #cffafe 0%,
+    #06b6d4 20%,
+    #0e7490 47%,
+    #164e63 50%,
+    #0e7490 53%,
+    #06b6d4 82%,
+    #cffafe 100%
+  );
+  box-shadow: 0 3px 10px rgba(6, 182, 212, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+}
+
+.fader-cap-red {
+  background: linear-gradient(
+    180deg,
+    #fecaca 0%,
+    #ef4444 20%,
+    #b91c1c 47%,
+    #7f1d1d 50%,
+    #b91c1c 53%,
+    #ef4444 82%,
+    #fecaca 100%
+  );
+  box-shadow: 0 3px 10px rgba(239, 68, 68, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Consistent dark track for horizontal range sliders */
+input[type="range"]:not([style*="vertical"]) {
+  accent-color: #f59e0b;
+  background-color: #1e2430;
+  border-radius: 9999px;
+}
+
